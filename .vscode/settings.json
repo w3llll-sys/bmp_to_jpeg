@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "bmp.h": "c",
+        "stdio.h": "c",
+        "cl_platform.h": "c"
+    }
+}
